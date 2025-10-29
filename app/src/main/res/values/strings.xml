@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Post4</string>
+        <!-- Other string resources may already be here -->
+
+        <string-array name="status_pernikahan">
+            <item>Belum Menikah</item>
+            <item>Menikah</item>
+            <item>Duda</item>
+            <item>Janda</item>
+        </string-array>
+</resources>
